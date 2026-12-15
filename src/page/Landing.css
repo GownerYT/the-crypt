@@ -1,0 +1,27 @@
+#landing {
+    background-image: url("../assets/background1.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+#skull-button {
+    width: 150px;
+    height: auto;
+
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#skull-button:hover {
+    transform: translateX(-50%) scale(1.1);
+}
