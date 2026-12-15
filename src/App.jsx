@@ -1,10 +1,11 @@
 import './App.css'
+import Landing from './page/Landing'
 
 function App() {
 
   return (
     <>
-      <h1>The Crypt</h1>
+      <Landing />
     </>
   )
 }
