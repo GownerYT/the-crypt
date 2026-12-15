@@ -10,11 +10,11 @@
 }
 
 #skull-button {
-    width: 150px;
+    width: clamp(100px, 12vw, 150px);
     height: auto;
 
     position: absolute;
-    bottom: 100px;
+    bottom: 15vh;
     left: 50%;
     transform: translateX(-50%);
 
