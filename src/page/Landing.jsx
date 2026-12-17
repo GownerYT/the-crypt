@@ -1,7 +1,8 @@
 import './Landing.css'
 import { useEffect, useState } from 'react'
 import { playMusic, toggleMusic } from '../scripts/music'
-import Skull from "../assets/skull.png"
+//import Skull from "../assets/skull.png"
+import Skull from "../assets/skull-orange.png"
 
 function Landing() {
 
